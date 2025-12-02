@@ -1,0 +1,11 @@
+{
+  "name": "log-chat-interactions",
+  "activities": [
+    {
+      "name": "CopyChatLogs",
+      "type": "Copy",
+      "source": { "type": "RestSource" },
+      "sink": { "type": "AzureSqlSink" }
+    }
+  ]
+}
